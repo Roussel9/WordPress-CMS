@@ -1,0 +1,9 @@
+# WordPress Plugins 
+wp-content/plugins/
+
+# WordPress Uploads
+wp-content/uploads/
+
+# WordPress Kern-Dateien 
+wp-admin/
+wp-includes/
