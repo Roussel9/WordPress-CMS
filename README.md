@@ -11,7 +11,7 @@ wordpress/
 ├── docker-compose.yml        # Startet alle Dienste (WordPress, MariaDB, Adminer)
 ├── wp-content/
 │   ├── plugins/
-│   │   └── demo.php          # Demo-Plugin (THM CMS – ändert Beitragstitel)
+│   │            
 │   ├── themes/               # Aktive Themes
 │   └── uploads/              # Hochgeladene Medien
 └── README.md
